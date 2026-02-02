@@ -1,0 +1,116 @@
+/* All main ilaa midkii laga reebo ma ahanee */
+
+main{
+    text-align: center;
+    margin: 20px;
+}
+
+/* -------------------All headers  ----------------- */
+header{
+    border-radius:40px;
+    background-color:black;
+    text-align: center;
+    color: white;
+} 
+
+/* ----------------All Navigations ----------------- */
+nav{
+    text-align: center;
+    font-size: larger;
+    font-weight: bold;
+
+}
+nav a{text-decoration: none;} /* xariiqda hoose */
+
+a:visited{color: blue; } /* color */
+
+/*1 mid aya shaqeynayo 2dan */
+a:active{color: yellow;} /*  click marki aan kusiino */
+a:hover{color: coral;}/*Mouse la dulgeeyo */
+
+/* ------------ Appointment page -------------------*/
+
+form fieldset{
+background-color: dodgerblue;
+width: 510px;
+border: 5px solid rgb(7, 143, 177);
+padding: 10px;
+border-radius: 30px;
+margin: 10px;
+}
+
+label{
+    color: white;
+    font-size: large;
+    font-weight: bolder;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* ------------------------ */
+input{
+    width: 500px;
+     height: 30px;
+    border-radius: 5px;
+}
+select{
+    width: 505px;
+    height: 30px;
+    border-radius: 5px;
+}
+textarea{
+    width: 500px;
+    height: 100px;
+    border-radius: 5px;
+}
+#submit{
+    background-color: red;
+    height: 50px;
+    margin-bottom: 10px;
+}
+#submit:hover{background-color: white;
+color: red;
+}
+
+/* -------------Contact us page --------------------*/
+
+#Contact{
+    /* border: 3px solid green; */
+    background-color: lightcyan;
+    /* display: inline-flex; */
+    border-radius: 20px;
+    text-align: center;
+    color: black;
+    font-size: xx-large;
+    font-weight: bolder;
+    padding: 20px;
+    margin: 20px;
+}
+#Contact:hover{color: red;}
+
+/* -----------------------footers------------------------- */
+/* footer oo kle */
+
+#ftr{
+    background-color: antiquewhite;
+    border-radius: 15px;
+    text-align: center;
+    color:   deeppink;
+    font-size: xx-large;
+    font-weight: bolder;
+    padding: 20px;
+    margin: 20px;
+}
+#ftr:hover{color: #21e621 ;}
+
+/* footer */
+#footer{
+     background-color: black;
+     border-radius: 15px;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    padding: 20px;
+    margin: 20px;
+}
+#footer:hover{color: blue;}

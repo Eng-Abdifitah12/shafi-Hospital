@@ -1,0 +1,144 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="logo.icon">
+    <!-- <link rel="stylesheet" href="STYLE.css"> -->
+    <link rel="stylesheet" href="form.css">
+    <title>Appointments | Shaafi Hospital</title>
+    
+    <style>
+        .form-page {
+            width: 360px;
+            padding: 8% 0 0;
+            margin: auto;
+        }
+        .form {
+            background: #0c40db;
+            margin: 0 auto 100px;
+            /* padding: 45px; */
+            text-align: center;
+            box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2), 0 5px 5px 0 rgba(0, 0, 0, 0.24);
+        }
+        
+        
+        .h1{
+            color: white;
+    
+        }
+    
+    </style>
+</head>
+<body>
+    <header><h1>Welcome to SHaafi Hospital</h1></header>
+
+    <nav>
+     <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;
+     <a href="About us.html">About Us</a>&nbsp;&nbsp;&nbsp;
+     <a href="Services.html">Services</a>&nbsp;&nbsp;&nbsp;
+     <a href="Doctors.html">Doctors</a>&nbsp;&nbsp;&nbsp;
+     <a href="form.html">Appointments Form</a>&nbsp;&nbsp;&nbsp;
+     <a href="Contact Us.html">Contact Us</a>&nbsp;&nbsp;&nbsp;
+    </nav>
+<hr>
+<div class="form-page">
+    <div class="form"> 
+
+    <form id="form" class="form"></form>   
+     
+        <fieldset>
+            
+            <h1 class="h1">Book Balan Qabsashada</h1>
+            
+
+
+            <label for="first name">First Name</label><br>
+            <input type="text" name="first name" id="first name" placeholder="So gali magacaga 1aad" required/><br><br>
+
+            <label for="Middle name">Middle Name</label><br>
+            <input type="text" name="Middle name" id="Middle name" placeholder="So gali magacaga 2aad" required/><br><br>
+
+            <label for="last name">Last Name</label><br>
+            <input type="text" name="last name" id="last name" placeholder="So gali magacaga 3aad" required/><br><br>
+
+            <!-- <label for="email">Email address</label><br>
+            <input type="email" name="email" id="email" placeholder="So gali Email kaga"><br><br> -->
+
+            <label for="phone number">Phone Number</label><br>
+            <input type="number" name="phone number" id="phone number" placeholder="061XXXXXXX"><br><br>
+
+            <label for="date">Date</label><br>
+            <input type="date" name="date" id="date"><br><br>
+
+            <label for="time">Time</label><br>
+            <select name="time" id="time">
+                <option value="Choose Time">---Choose Time---</option>
+                <option value="7:00 AM">7:00 AM</option>
+                <option value="8:00 AM">8:00 AM</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+            </select><br><br>
+
+            <label for="Gender">Gender</label><br>
+            <select name="Gender" id="Gender">
+                <option value="Choose Gender">--Choose Gender--</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select><br><br>
+
+            <label for="Preffered Doctor">Preffered Doctor</label><br>
+            <select name="Preffered Doctor" id="Preffered Doctor">
+                <option value="Choose Doctor ">---Choose Doctor---</option>
+                <option value="Dr. Abdifitah Sheikh Ibrahim ">Dr.Abdifitah(General Medicine)</option>
+                <option value="Dr. Tahlil Abdi Afrah">Dr.Tahlil(General Medicine)</option>
+                <option value="Dr. RAAGE Cabduqadir (MARSHAAL)">Dr.RAAGE{Internal Medicine & Family Medicine}</option>
+                <option value="Dr. Ahmed Omar Abdi (Bashi)">Dr.Bashi{Surgeon}</option>
+                <option value="Dr. SHAAFI Adam Dirir">Dr.Shafi'i(General Surgery)</option>
+                <option value="Dr. NASRA Ahmed Sudi">Dr.Nasra(minimal surgery)</option>
+                <option value="Dr. ABDI FARAH TANO">Dr.ABDI TANO (ICU)</option>
+                <option value="Dr. AHMED ALI MOHAMUD">Dr.AHMED (Internal Medicine)</option>
+                <option value="Dr. ABDILADHIF MOHAMED ALI">Dr.ABDILADHIF(Neurology)</option>
+                <option value="Dr. Abdinor Mohamed Jamac">Dr.Abdinor(Cardiology)</option>
+                <option value="Dr. Abdullahi Hassan Abdinur">Dr.Abdullahi(Pulmonology)</option>
+                <option value="Dr. Mohamed Ali Hersi">Dr.Mohamed(Dermatology)</option>
+                <option value="Dr. Abdirizak Ali Abdi">Dr.Abdirizak(Orthopaedic Surgery)</option>
+            </select><br><br>
+
+            <label for="Nuuca Xanuunka">Nuuca Xanuunka</label><br>
+            <input type="text" name="Nuuca Xanuunka" id="Nuuca Xanuunka" placeholder="Fadlan noo sheeg Nuuca Xanunkaga"><br><br>
+
+            <label for="Describe Condition">Describe Condition</label><br>
+            <textarea name="Describe Condition" id="Describe Condition" placeholder="Fadlan Nala wadaag Dhibaatoyinkaga Caafimaad "></textarea><br><br>
+
+            <input type="submit" name="submit" id="submit" value="Book Appointment">
+
+        </fieldset>
+     </form>
+    
+    </div> 
+<hr>
+ <div id="ftr">
+     SHAAFI HOSPITAL 
+     +252616113911 
+
+     Dagmada Hodon Mogadishu Banaadir, Somalia
+    </div>
+
+<script src="form.js"></script>
+    <div id="footer">
+    <footer>
+        &copy; 2025 Developed by ABDIFITAH 
+         <a href="http://Wa.me/252615659790">WhatsApp</a>
+    </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* All main ilaa midkii laga reebo ma ahanee */
+
+
+/* -------------------All headers  ----------------- */
+header{
+    border-radius:40px;
+    background-color:black;
+    text-align: center;
+    color: white;
+} 
+
+/* ----------------All Navigations ----------------- */
+nav{
+    text-align: center;
+    font-size: larger;
+    font-weight: bold;
+
+}
+nav a{text-decoration: none;} /* xariiqda hoose */
+
+a:visited{color: blue; } /* color */
+
+/*1 mid aya shaqeynayo 2dan */
+a:active{color: yellow;} /*  click marki aan kusiino */
+a:hover{color: coral;}/*Mouse la dulgeeyo */
+
+/* ------------ Appointment page -------------------*/
+
+
+
+label{
+    color: white;
+    font-size: large;
+    font-weight: bolder;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* ------------------------ */
+input{
+     height: 30px;
+     width: 300px;
+
+}
+select{
+    width: 300px;
+    height: 30px;
+}
+textarea{
+    width: 300px;
+    height: 100px;
+    
+}
+
+#submit{
+    background-color: red;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+
+/* #submit:hover{background-color: white;
+color: red;
+} */
+
+
+
+/* -----------------------footers------------------------- */
+/* footer oo kle */
+
+#ftr{
+    background-color: antiquewhite;
+    border-radius: 15px;
+    text-align: center;
+    color:   deeppink;
+    font-size: xx-large;
+    font-weight: bolder;
+    padding: 20px;
+    margin: 20px;
+}
+#ftr:hover{color: #21e621 ;}
+
+/* footer */
+#footer{
+     background-color: black;
+     border-radius: 15px;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    padding: 20px;
+    margin: 20px;
+}
+#footer:hover{color: blue;}
